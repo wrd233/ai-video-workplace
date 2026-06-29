@@ -1,0 +1,25 @@
+project:
+  id: machine_dog_promo
+  title: 机器狗宣传短片工程
+  description: >
+    用于管理机器狗宣传短片的原始音频、实拍片段、AI 生成片段、字幕和剪映前置说明。
+  aspect_ratio: "9:16"
+  target_width: 1080
+  target_height: 1920
+  target_fps: 30
+  duration: "00:02:00.0"
+
+validation:
+  duration_tolerance:
+    shorter_by_seconds: 1.0
+    longer_by_seconds: 2.0
+  expected_video_has_audio: false
+
+paths:
+  shot_cards_dir: shot_cards
+  seedance_prompts_dir: prompts/seedance
+  subtitles_dir: subtitles
+  raw_uploads_dir: media/raw_uploads
+  managed_media_dir: media/managed
+  processed_media_dir: media/processed
+  exports_dir: exports
