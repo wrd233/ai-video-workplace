@@ -17,6 +17,8 @@ export interface Segment {
   source_out?: string | null;
   summary?: string;
   usage_hint?: string;
+  layer_hint?: string;
+  sync_hint?: string;
   shot_card_path?: string;
   prompt_path?: string;
 }

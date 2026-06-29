@@ -57,7 +57,7 @@ export function App() {
             }}
             onPlayhead={setPlayhead}
           />
-          <MediaPreview selected={selected} assets={data.assets} data={data} playhead={playhead} />
+          <MediaPreview selected={selected} assets={data.assets} data={data} playhead={playhead} onPlayhead={setPlayhead} />
         </div>
         <SegmentDetailPanel
           segmentId={selected?.segment_id}
